@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>לוח שנה עברי–לועזי</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="preconnect" href="https://esm.sh">
+  <meta name="color-scheme" content="dark light">
+  <meta name="description" content="לוח שנה עברי–לועזי עם ניווט חודשי">
+  <meta name="robots" content="noindex, nofollow">
+</head>
+<body>
+  <div class="app">
+    <header class="toolbar">
+      <button id="prev" aria-label="חודש קודם">‹</button>
+      <h1 id="title"></h1>
+      <button id="next" aria-label="חודש הבא">›</button>
+    </header>
+    <div class="weekday-row" id="weekday-row"></div>
+    <div id="grid" class="grid"></div>
+  </div>
+  <script type="module" src="app.js"></script>
+</body>
+</html>
